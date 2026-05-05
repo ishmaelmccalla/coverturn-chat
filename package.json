@@ -1,0 +1,56 @@
+{
+  "name": "@ishmaelmccalla/coverturn-chat",
+  "version": "0.1.0",
+  "description": "A floating AI chatbot widget in React. Streaming Claude responses, inline lead capture, themeable via CSS variables. Bring your own Cloudflare Worker.",
+  "keywords": [
+    "react",
+    "chatbot",
+    "ai",
+    "anthropic",
+    "claude",
+    "cloudflare-workers",
+    "lead-capture",
+    "widget"
+  ],
+  "author": "Ishmael McCalla <ishmael.mccalla@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ishmaelmccalla/coverturn-chat.git"
+  },
+  "homepage": "https://github.com/ishmaelmccalla/coverturn-chat",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./styles.css": "./dist/styles.css"
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "vite build && tsc --emitDeclarationOnly --outDir dist",
+    "dev": "vite",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "typescript": "^5.4.0",
+    "vite": "^5.4.0"
+  }
+}
